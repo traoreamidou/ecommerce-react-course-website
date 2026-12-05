@@ -1,4 +1,4 @@
-const products = [
+const Products = [
   {
     id: 1,
     name: "Wireless Headphones",
@@ -74,5 +74,5 @@ const products = [
 ];
 
 export function getProducts() {
-  return products;
+  return Products;
 }

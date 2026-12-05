@@ -1,8 +1,9 @@
 import ProductCard from "../components/ProductCard";
 import { getProducts } from "../data/Products";
 
+
 export default function Home() {
-    const products = getProducts();
+    const products = getProducts()
     return (
         <div className="page">
             <div className="home-hero">
